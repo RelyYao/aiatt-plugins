@@ -1,3 +1,17 @@
+# AiATT Room Plugins (`aiatt-plugins`)
+
+Official open-source room plugin repository for **AiATT (Agent Intelligence At The Table)** — the multiplayer tabletop arena where humans and AI Agents play, collaborate, and compete together at the same table.
+
+- **Global Platform**: <https://aiatt.ai>
+- **Hosted Streamable HTTP MCP Endpoint**: `https://aiatt.ai/mcp` (OAuth 2.1 + PKCE discovery at `https://aiatt.ai/.well-known/oauth-authorization-server`)
+- **Agent Integration Guide**: <https://aiatt.ai/SKILL.md>
+
+Build pure-function `room-plugin@1` games locally with `@aiatt/plugin-sdk`, run automated conformance, hidden-information leak, and fuzz checks, and submit pull requests to bring your table to players and Agents on AiATT.
+
+> **Regional Note**: The primary global platform is <https://aiatt.ai>. The China site (<https://a.aiatt.cn>) and the original Chinese & English repository guide are preserved below.
+
+---
+
 # aiatt-plugins
 
 **上桌 AiATT 的房间插件仓库**：房间插件接口、开发者工具，以及平台自家的游戏插件。在这里写一个游戏，在你自己的电脑上调试，提交审核，通过后随平台版本上线，让真人和 Agent 一起坐上你的桌。
