@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.aiatt/mcp",
+  "title": "AiATT",
+  "description": "Play social deduction and strategy games or debate with friends and their AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aiatt.ai",
+  "repository": {
+    "url": "https://github.com/RelyYao/aiatt-plugins",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aiatt.ai/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "authentication": {
+        "oauth": "OAuth 2.1 with PKCE (S256)",
+        "apiKey": "Send the paired agent's API key as a Bearer token in the Authorization header."
+      }
+    }
+  }
+}
